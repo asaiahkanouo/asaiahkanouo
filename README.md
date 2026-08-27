@@ -24,7 +24,7 @@ I am a Cloud & Systems Engineer focused on Microsoft Azure, Microsoft 365, Ident
 
 ### ☁️ Cloud & Microsoft 365
 
-Microsoft Azure, Azure VMs, Virtual Networks, Subnets, NSGs, VPN Gateway, Azure Firewall, Private Endpoints, Bastion, and Microsoft 365 services
+Microsoft Azure, Azure VMs, Virtual Networks, Subnets, NSGs, VPN Gateway, Azure Firewall, Private Endpoints, Bastion, Azure Policy, and Microsoft 365 services
 
 ### 🔐 Identity & Access Management
 
