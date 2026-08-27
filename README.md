@@ -24,13 +24,23 @@ I am a Cloud & Systems Engineer focused on Microsoft Azure, Microsoft 365, Ident
 
 ### ☁️ Cloud & Microsoft 365
 
+Microsoft Azure, Azure VMs, Virtual Networks, Subnets, NSGs, VPN Gateway, Azure Firewall, Private Endpoints, Bastion, and Microsoft 365 services
+
 ### 🔐 Identity & Access Management
+
+Microsoft Entra ID | Active Directory | RBAC | MFA | Conditional Access | Identity Governance
 
 ### 🖥️ Windows Infrastructure
 
+Windows Server | Active Directory Domain Services (AD DS) | Domain Controllers | Group Policy | DNS | DHCP
+
 ### 🛡️ Security & Monitoring
 
+Microsoft Sentinel | Microsoft Defender for Cloud | Microsoft Defender for Endpoint | Log Analytics | KQL | Tenable Nessus
+
 ### ⚙️ Automation & Scripting
+
+PowerShell | Bash | Azure CLI
 
 ## 📜 Certifications
 
