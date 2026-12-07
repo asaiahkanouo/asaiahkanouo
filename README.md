@@ -4,7 +4,11 @@
 
 Azure | Microsoft 365 | Identity and Access Management | Microsoft Entra ID | Active Directory | Windows Server | Cybersecurity | Vulnerability Management
 
-I am a Cloud & Systems Engineer focused on Microsoft Azure, Microsoft 365, Identity and Access Management, Microsoft Entra ID, Active Directory, Windows Server, and cybersecurity. I build hands-on projects that simulate real-world IT environments and demonstrate practical skills in cloud infrastructure, identity and access management, systems administration, security monitoring, and vulnerability management. My projects document real-world configurations, troubleshooting, end-user support, security implementations, and technical solutions across Microsoft cloud and hybrid environments.
+I am a Cloud & Systems Engineer focused on Microsoft cloud technologies, hybrid infrastructure, Identity and Access Management, Systems Administration, and cybersecurity.
+
+I build hands-on technical projects that simulate real-world IT environments and demonstrate practical experience with cloud infrastructure, identity and access management, systems administration, Windows Administration, security monitoring, vulnerability management, and automation.
+
+My portfolio documents infrastructure deployments, technical configurations, security implementations, troubleshooting exercises, and lessons learned across Microsoft Azure and hybrid environnments. 
 
 ## 👨‍💻 Cloud & Systems Projects
 
